@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Sacramento&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(135deg, #FFE4E6 0%, #FFC0CB 50%, #FFB6C1 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .birthday-gradient {
+    background: linear-gradient(135deg, #FFC0CB 0%, #FFB6C1 50%, #FF69B4 100%);
+  }
+  
+  .romantic-shadow {
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+  }
+  
+  .floating-element {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .sparkle-effect {
+    animation: sparkle 1.5s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .text-shadow-pink {
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.5);
+  }
+  
+  .glow-pink {
+    filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.8));
+  }
+}
